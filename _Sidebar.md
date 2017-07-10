@@ -1,9 +1,10 @@
+* [Home](https://github.com/Bios-Marcel/ServerBrowser/wiki/Home)
 * User Documentation
     * Server list
         * Favourites
         * All
     * Past Usernames
-    * Version Changer
+    * [Version Changer](https://github.com/Bios-Marcel/ServerBrowser/wiki/Version-Changer)
     * Files
     * Settings
 * Developer Documentation
