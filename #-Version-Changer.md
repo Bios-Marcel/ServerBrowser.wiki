@@ -1,5 +1,3 @@
-# Version Changer
-
 ## What is the Version Changer?
 
 The Version Changer allows you to easily change between all SA-MP versions from `0.3a` to `0.3.7`.
