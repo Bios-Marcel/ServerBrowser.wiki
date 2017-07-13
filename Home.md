@@ -7,7 +7,7 @@ Welcome to the ServerBrowser wiki!
         * Favourites
         * All
     * Past Usernames
-    * Version Changer
+    * [Version Changer](https://github.com/Bios-Marcel/ServerBrowser/wiki/Verion-Changer)
     * Files
-    * Settings
+    * [Settings](https://github.com/Bios-Marcel/ServerBrowser/wiki/Settings)
 * Developer Documentation
