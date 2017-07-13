@@ -6,5 +6,5 @@
     * Past Usernames
     * [Version Changer](https://github.com/Bios-Marcel/ServerBrowser/wiki/Version-Changer)
     * Files
-    * Settings
+    * [Settings](https://github.com/Bios-Marcel/ServerBrowser/wiki/Settings)
 * Developer Documentation
