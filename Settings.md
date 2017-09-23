@@ -12,13 +12,9 @@ As of now, this feature hasn't been implemented yet, but it will most likely be 
 
 ## General
 
-### SA-MP Path
+### Custom SA-MP Path
 > The SA-MP Path will tell the launcher where your San Andreas Multiplayer installation lies, the launcher needs that in order to launch SA-MP and change the SA-MP version if wanted by the user.
-> This path will be automatically detected and may only have to be adjusted if multiple SA-MP installations exist or it can't be automatically detected.
-
-### Notify server on startup
-> Enabling this settings causes the client to send a simple message to the server as soon as the client starts up. This does help me (Marcel) to collect information about how many people use this application.
-> Don't worry, none of your private data will be sent, only the country you are in and the time.
+> This path will be automatically detected and may only have to be set manually if multiple SA-MP installations exist or if SA-MP couldn't be automatically detected.
 
 ### Remember last view
 > On the left side of the application you see the menu bar, whenever clicking one of the menu items, another view opens. If this setting is enabled, on startup the client will automatically use the last view that has been used.
@@ -50,3 +46,9 @@ TODO
 ### Show change log after the application has been updated
 
 > After successfully updating the application, a tray notification will show that when clicked displays a dialog containing the change log.
+
+## Downloads
+
+### Allow caching downloaded SA-MP versions
+
+> If this is enabled, any SA-MP version you install, will automatically be cached and reused the next time u decide to install the same version again.
