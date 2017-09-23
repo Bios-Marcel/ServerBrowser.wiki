@@ -3,7 +3,7 @@
     * Server list
         * Favourites
         * All
-    * Past Usernames
+    * [Past Usernames](https://github.com/Bios-Marcel/ServerBrowser/wiki/Past-Usernames)
     * [Version Changer](https://github.com/Bios-Marcel/ServerBrowser/wiki/Version-Changer)
     * Files
     * [Settings](https://github.com/Bios-Marcel/ServerBrowser/wiki/Settings)
