@@ -21,7 +21,15 @@ As of now, this feature hasn't been implemented yet, but it will most likely be 
 
 ## SA-MP
 
-TODO
+Taken from (http://wiki.sa-mp.com/wiki/Sa-mp.cfg)
+
+| Name | Description |
+| ---- | ----------- |
+| pagesize | This allows players to set the number of lines displayed in the chat window. It may be set between 10 and 20 lines. The default is 10 lines. This option can be set in-game using the client-side /pagesize command. |g
+| fpslimit | This allows players to set a specific FPS limit, when the frame limiter option is enabled in the GTA:SA menu. Values accepted are 20 to 90. The default set by SA-MP is 50. This option can be changed in-game with the client-side /fpslimit command. |
+| disableheadmove | This option controls whether player's heads move in the direction they are looking. 1 disables head movements, 0 enables it. This option can be toggled in-game with the client-side /headmove command. |
+| timestamp | This allows players to show a local timestamp at the side of chat messages. 1 enables timestamps, and 0 disables them. This can be toggled in-game using the client-side /timestamp command. |
+| ime | This controls whether the chat window input supports Input Method text editing and language switching. 1 enables IME, 0 disables it. |
 
 ## Appearance
 
